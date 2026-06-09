@@ -1,0 +1,5 @@
+.cache/
+.cursor/
+build/
+.vscode/
+compile_commands.json

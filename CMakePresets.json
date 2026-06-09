@@ -1,0 +1,33 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "native-gcc16-release",
+      "displayName": "Native Release (g++-16)",
+      "generator": "Unix Makefiles",
+      "binaryDir": "${sourceDir}/build/native-gcc16",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_CXX_COMPILER": "g++-16",
+        "PORTCAT_ENABLE_URING": "ON",
+        "PORTCAT_BUILD_TESTS": "ON",
+        "PORTCAT_BUILD_BENCHMARKS": "ON"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "native-gcc16-release",
+      "configurePreset": "native-gcc16-release"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "native-gcc16-release",
+      "configurePreset": "native-gcc16-release",
+      "output": {
+        "outputOnFailure": true
+      }
+    }
+  ]
+}
